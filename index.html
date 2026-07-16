@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BryanTheTutorialGuy's Repo List</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: #efeff4; /* Classic iOS 7 grouped background grey */
+            font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #000000;
+            -webkit-font-smoothing: antialiased;
+            -webkit-user-select: none; /* Prevents text selection for a native feel */
+            user-select: none;
+        }
+        .header {
+            text-align: center;
+            padding: 35px 15px 20px;
+        }
+        .header h1 {
+            font-weight: 200; /* Super thin iOS 7 font style */
+            font-size: 26px;
+            margin: 0 0 6px 0;
+            color: #000000;
+            letter-spacing: -0.5px;
+        }
+        .header p {
+            font-weight: 300;
+            font-size: 13px;
+            color: #8e8e93; /* iOS 7 grey label color */
+            margin: 0;
+            line-height: 1.4;
+        }
+        .table-group {
+            background-color: #ffffff;
+            border-top: 0.5px solid #c8c7cc; /* Ultra-thin iOS 7 borders */
+            border-bottom: 0.5px solid #c8c7cc;
+            margin-bottom: 30px;
+        }
+        .table-row {
+            display: block;
+            text-decoration: none;
+            color: #007aff; /* Signature iOS 7 system interactive blue */
+            font-weight: 400;
+            font-size: 17px;
+            padding: 12px 35px 12px 15px; /* Added right padding to protect chevron space */
+            position: relative;
+            border-bottom: 0.5px solid #c8c7cc;
+            transition: background-color 0.1s ease;
+        }
+        .table-row:last-child {
+            border-bottom: none;
+        }
+        .table-row:active {
+            background-color: #e5e5ea; /* Subtle iOS 7 tap feedback */
+        }
+        /* Tap disclosure chevron on the right side */
+        .table-row::after {
+            content: "〉"; 
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #c7c7cc;
+            font-size: 13px;
+            font-weight: 300;
+        }
+        .sub-label {
+            display: block;
+            font-size: 12px;
+            color: #8e8e93;
+            font-weight: 300;
+            margin-top: 2px;
+        }
+        .warning-note {
+            display: block;
+            font-size: 12px;
+            color: #ff3b30; /* iOS 7 bright red warning text */
+            font-weight: 500;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>BryanTheTutorialGuy's Repo List</h1>
+        <p>Tap any option below on your jailbroken device to add the source directly to Cydia.</p>
+    </div>
+
+    <div class="table-group">
+        <!-- bag.xml Repo -->
+        <a class="table-row" href="cydia://url/https://bag-xml.com">
+            + Add bag.xml Repo
+            <span class="sub-label">Home of BlueTweety, MapsX, and TubeRepair.</span>
+        </a>
+
+        <!-- Luke's Repo (Contains iocaste untether) -->
+        <a class="table-row" href="cydia://url/https://github.io">
+            + Add Luke's Repo
+            <span class="warning-note">THIS ONLY WORKS IN CARBON.</span>
+        </a>
+
+        <!-- Karen's Repo (Amazing for legacy utilities) -->
+        <a class="table-row" href="cydia://url/https://akemi.ai">
+            + Add Karen's Repo
+            <span class="sub-label">Essential legacy system tweaks and system tools.</span>
+        </a>
+
+        <!-- IPG's Repo (Crucial for fixing YouTube/App Store on iOS 7/8/9) -->
+        <a class="table-row" href="cydia://url/https://invoxiplaygames.uk">
+            + Add IPG's Repo
+            <span class="sub-label">Features legacy layout fixes and YouTube helpers.</span>
+        </a>
+
+        <!-- Legacy Jailbreak Repo (Great retro community tools) -->
+        <a class="table-row" href="cydia://url/https://legacyjailbreak.com">
+            + Add Legacy JB Repo
+            <span class="sub-label">A massive archive of historical jailbreak resources.</span>
+        </a>
+    </div>
+
+</body>
+</html>
